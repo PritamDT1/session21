@@ -15,6 +15,8 @@ model = jb.load(session20_dir/"LR_Choclate.pki")
 
 columns = jb.load(session20_dir/"LR_cholate-columns.pki")
 
+
+
 scaler = jb.load(session20_dir/"LR_Cholate-scaler.pki")
 st.set_page_config(page_title="Cholate Amount Predection",layout="centered")
 st.title("Cholate Amount Predection")

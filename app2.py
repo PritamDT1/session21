@@ -26,7 +26,7 @@ columns = jb.load(session20_dir / "columns.pkl")
 
 print("Loading sucessful")
 
-
+st.set_page_config("Ford Car Price Predictor",layout='wide')
 
 print("Configuration sucessful.")
 
