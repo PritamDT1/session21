@@ -24,7 +24,7 @@ st.set_page_config(page_title="Life Expectancy Predictor", layout="centered")
 # -------------------------
 # Header with Image Banner
 # -------------------------
-st.image(r"D:\pritam\Pictures\OIP.jpeg", width=300)
+st.image("https://s7d1.scene7.com/is/image/wbcollab/India_PM_Narendra_Modi-2?qlt=90&fmt=webp&resMode=sharp2", width=300)
 st.title("🌍 Life Expectancy Predictor")
 st.caption("Predict life expectancy based on health, economic, and demographic parameters.")
 st.markdown("---")
@@ -110,7 +110,7 @@ if btn:
     predection = predection.flatten()
 
     st.subheader("📈 Prediction Results")
-    st.image(r"D:\pritam\Pictures\0817da430c6e0b89ab1d21ebb1947a93.jpeg", width=200)
+    st.image("https://i.pinimg.com/736x/08/17/da/0817da430c6e0b89ab1d21ebb1947a93.jpg", width=200)
 
     labels = [
         'Life expectancy ', 'Adult Mortality', 'percentage expenditure',
