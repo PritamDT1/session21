@@ -24,7 +24,7 @@ st.set_page_config(page_title="Life Expectancy Predictor", layout="centered")
 # -------------------------
 # Header with Image Banner
 # -------------------------
-st.image("D:\pritam\Pictures\OIP.jpeg", width=300)
+st.image(r"D:\pritam\Pictures\OIP.jpeg", width=300)
 st.title("🌍 Life Expectancy Predictor")
 st.caption("Predict life expectancy based on health, economic, and demographic parameters.")
 st.markdown("---")
